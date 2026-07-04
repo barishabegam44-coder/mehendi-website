@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- SLIDESHOW BACKGROUND -->
+<div class="slideshow">
+    <img src="/static/images/hero1.jpg" class="slide" alt="Hero 1">
+    <img src="/static/images/hero2.jpg" class="slide" alt="Hero 2">
+    <img src="/static/images/hero3.jpg" class="slide" alt="Hero 3">
+</div>
+
+<div class="page">
+
+    <div class="auth-box">
+
+        <h1>🔐 Admin Login</h1>
+
+        {% if error %}
+        <div class="success-msg" style="background:#ffebee;color:red;">
+            {{ error }}
+        </div>
+        {% endif %}
+
+        <form method="POST">
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter Admin Password"
+                required
+            >
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <br>
+
+        <a href="/" class="btn">
+            ⬅ Back To Home
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

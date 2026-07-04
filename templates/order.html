@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Place Order - Mehendi Art Studio</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+.auth-box label{
+    display:block;
+    text-align:left;
+    margin-top:10px;
+    font-weight:600;
+    color:#6a1b9a;
+}
+
+.required-note{
+    font-size:13px;
+    color:#666;
+    margin-bottom:15px;
+}
+
+.payment-box{
+    background:#f8f3ff;
+    padding:15px;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+textarea{
+    resize:none;
+}
+
+.order-wrapper{
+    position:relative;
+    z-index:2;
+}
+
+.bottom-back{
+    text-align:center;
+    margin-bottom:40px;
+    position:relative;
+    z-index:2;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- BACKGROUND SLIDESHOW -->
+<div class="slideshow">
+
+    <img src="/static/images/hero1.jpg" class="slide">
+    <img src="/static/images/hero2.jpg" class="slide">
+    <img src="/static/images/hero3.jpg" class="slide">
+
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        🌸 Mehendi Art Studio
+    </div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+    </div>
+
+</nav>
+
+<!-- ORDER FORM -->
+<section class="page order-wrapper">
+
+    <div class="auth-box">
+
+        <h1>🛒 Place Your Order</h1>
+
+        <p class="required-note">
+            ⚠ Please fill all details before placing your order
+        </p>
+
+        <form method="POST">
+
+            <!-- NAME -->
+            <label>👤 Full Name *</label>
+
+            <input
+                type="text"
+                name="name"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <!-- PHONE -->
+            <label>📱 Phone Number *</label>
+
+            <input
+                type="tel"
+                name="phone"
+                placeholder="Enter phone number"
+                required
+            >
+
+            <!-- ADDRESS -->
+            <label>📍 Delivery Address *</label>
+
+            <textarea
+                name="address"
+                placeholder="Enter complete delivery address"
+                required
+                style="
+                width:100%;
+                height:120px;
+                padding:15px;
+                border:none;
+                border-radius:10px;
+                background:#f5f0ff;
+                margin-top:5px;">
+            </textarea>
+
+            <!-- PRODUCT -->
+            <label>🛍 Select Product *</label>
+
+            <select name="product" required>
+
+                <option value="">
+                    Choose Product
+                </option>
+
+                <option value="Henna Cone - ₹50">
+                    🌿 Henna Cone - ₹50
+                </option>
+
+                <option value="Nail Cone - ₹80">
+                    💅 Nail Cone - ₹80
+                </option>
+
+                <option value="Black Henna - ₹120">
+                    🖤 Black Henna - ₹120
+                </option>
+
+                <option value="White Henna - ₹150">
+                    🤍 White Henna - ₹150
+                </option>
+
+            </select>
+
+            <!-- QUANTITY -->
+            <label>📦 Quantity *</label>
+
+            <input
+                type="number"
+                name="quantity"
+                min="1"
+                value="1"
+                required
+            >
+
+            <!-- PAYMENT -->
+            <div class="payment-box">
+
+                <h3 style="color:#6a1b9a;">
+                    💳 Payment Details
+                </h3>
+
+                <p>
+                    <b>GPay Number:</b>
+                    8248288733
+                </p>
+
+                <img
+                    src="/static/images/gpay-qr.png"
+                    alt="GPay QR Code"
+                    style="
+                    width:220px;
+                    border-radius:15px;
+                    margin:10px 0;
+                    "
+                >
+
+                <p style="font-size:13px;color:#555;">
+                    Scan the QR code and complete payment before confirming your order.
+                </p>
+
+            </div>
+
+            <!-- SUBMIT -->
+            <button
+                type="submit"
+                class="btn"
+                style="width:100%;margin-top:20px;"
+            >
+                ✅ Confirm Order
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- BACK BUTTON AT BOTTOM -->
+<div class="bottom-back">
+
+    <a href="/" class="btn">
+        ⬅ Back To Home
+    </a>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <h3>🌸 Mehendi Art Studio</h3>
+
+    <p>
+        Premium Henna Products & Bridal Supplies
+    </p>
+
+    <p>
+        📱 GPay: 8248288733
+    </p>
+
+    <p>
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+</body>
+</html>

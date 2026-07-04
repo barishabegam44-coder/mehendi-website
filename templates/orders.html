@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Place Order - Mehendi Art Studio</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🌸 Mehendi Art Studio</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/products">Products</a>
+    </div>
+</nav>
+
+
+<!-- ORDER SECTION -->
+<section class="page">
+
+    <div class="auth-box">
+
+        <h1>🛒 Place Your Order</h1>
+
+        <form method="POST">
+
+            <!-- ✅ FIXED FIELD NAMES -->
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="tel" name="phone" placeholder="Phone Number" required>
+
+            <textarea name="address"
+                placeholder="Delivery Address"
+                required
+                style="width:100%;height:100px;padding:15px;border-radius:10px;border:none;background:#f5f0ff;margin-top:10px;">
+            </textarea>
+
+            <select name="product" required>
+
+                <option value="">Select Product</option>
+
+                <option value="Henna Cone - ₹50">Henna Cone - ₹50</option>
+                <option value="Nail Cone - ₹80">Nail Cone - ₹80</option>
+                <option value="Black Henna - ₹120">Black Henna - ₹120</option>
+                <option value="White Henna - ₹150">White Henna - ₹150</option>
+
+            </select>
+
+            <input type="number" name="quantity" placeholder="Quantity" required>
+
+            <!-- PAYMENT -->
+            <h3 style="color:#6a1b9a;margin-top:15px;">💳 Payment Details</h3>
+
+            <p>GPay Number: <b>8248288733</b></p>
+
+            <img src="/static/images/gpay-qr.png"
+                 alt="QR Code"
+                 style="width:200px;border-radius:15px;margin:10px 0;">
+
+            <input type="text" name="payment_id" placeholder="UPI Transaction ID" required>
+
+            <button type="submit" class="btn">
+                ✅ Confirm Order
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</body>
+</html>
