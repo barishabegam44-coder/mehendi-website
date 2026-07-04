@@ -691,6 +691,23 @@ body{
     background:white;
     transform:translateY(-3px);
 }
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center center;
+    opacity:0;
+    animation:slider 15s infinite;
+}
+@media(max-width:768px){
+
+    .slide{
+        object-fit:cover;
+        object-position:center center;
+    }
+
+}
 .payment-box{
     background:white;
     padding:30px;
